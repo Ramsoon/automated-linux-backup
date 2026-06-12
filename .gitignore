@@ -1,0 +1,59 @@
+# Backup Artifacts
+
+backups/
+*.tar
+*.tar.gz
+*.dump
+*.sql
+
+# Logs
+
+logs/
+*.log
+
+# Temporary Files
+
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# PostgreSQL Credentials
+
+
+.pgpass
+*.pgpass
+
+
+.env
+.env.*
+*.env
+
+# AWS Credentials
+
+.aws/
+
+# IDEs
+
+.vscode/
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Python (if future automation scripts are added)
+
+__pycache__/
+*.pyc
+
+# Test Artifacts
+
+test-output/
+restore-output/
+
+# Local Configuration Overrides
+
+config/*.local.conf

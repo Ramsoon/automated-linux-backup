@@ -1,0 +1,5 @@
+# Daily backup
+0 1 * * * /opt/backup/scripts/backup.sh
+
+# Weekly restore validation
+0 3 * * 0 /opt/backup/scripts/validate_latest_backup.sh
